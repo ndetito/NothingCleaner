@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "NothingCleaner",
+    "slug": "nothingcleaner",
+    "extra": {
+      "eas": {
+        "projectId": "4d6e06de-28aa-4118-804e-b60e99bd155b"
+      }
+    },
+    "owner": "ndetito"
+  }
+}
